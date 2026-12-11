@@ -1,0 +1,1 @@
+un test en reseaux informatiques encadre par mon prof BRAHIM BAKKAS .cet test m';a enseigne beaucoup de chose a propos des reseaux et les details des configurations des differenetes composantes de reseau , et aussi de bien gerer mon stress.
